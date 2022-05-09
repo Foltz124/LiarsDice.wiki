@@ -9,12 +9,14 @@
 * Bring up reference to hands in liars dice
 * Display what hand you have after you roll
 * "Diminishing counter" gameplay mode
+* No sound design
 
 ### Before Chris comes "nice to haves"
 
 * Input counter count
 * Input players names
 * Play again with same player count and names
+* Sound "3 dice rolled" said out loud
 
 ### Post MVP Features
 
