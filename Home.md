@@ -21,6 +21,7 @@
 * Gambling mode
 * Multiple sided die
 * Make it look really good (extra animations)
+* Ambitious: online multiplayer/random matchmaking (would need a way for user to input bluff)
 
 ## Gameplay UX
 
@@ -72,6 +73,16 @@ if player names no -> move on
 input counter count (default to 5)
 
 begin game.
+
+## Backend needs
+
+* Need to store player counter counts. Needs to scalable to player count and data structure needs to be highly accessible. Needs to have some unique identifier for player.
+* Need to know index/current player (depending on implementation is a given)
+* Need to keep dice state throughout. Be able to mark certain dice as "held". When rolled, replace non held dice with random number.
+
+
+
+
 
  
 
